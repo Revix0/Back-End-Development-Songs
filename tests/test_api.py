@@ -10,7 +10,7 @@ from backend import app
 
 
 class InsertResult:
-    inserted_id = "test-object-id"
+    inserted_id = "new-object-id"
 
 
 class DeleteResult:
